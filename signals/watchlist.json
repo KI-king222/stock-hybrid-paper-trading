@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T23:21:00",
+  "updated_at": "2026-11-28T23:21:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -7,7 +7,7 @@
       "title": "ASML Holding",
       "priority": 1,
       "status": "active",
-      "reason": "Monopol Lithographie, AI-Chip-Demand stark (Backlog bis 2030), Score 17.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
+      "reason": "Monopol Lithographie, AI-Chip-Demand stark (Backlog bis 2030), Score 22.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
       "added_at": "2026-10-23"
     },
     {
@@ -15,23 +15,15 @@
       "title": "Siemens Energy",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, curr 112.46, Score 30.2), These intakt (Backlog/Gas-Demand/Guidance/Rekordjahr), Algo hält (P&L ~-12.5%) – beobachten für möglichen Nachkauf bei besserem Markt/Dip",
-      "added_at": "2026-11-06"
-    },
-    {
-      "ticker": "MU",
-      "title": "Micron Technology",
-      "priority": 2,
-      "status": "active",
-      "reason": "AI-Memory / starke Berichtslage, extreme Volatilität – Qualität beobachten, nicht kaufreif",
+      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, curr 117.0, ~-8.9%, Score 37.2), Backlog/Guidance/Rekordjahr-These intakt – weiter beobachten, Algo hält bei schwachem Markt",
       "added_at": "2026-10-23"
     },
     {
       "ticker": "SAP.DE",
       "title": "SAP",
-      "priority": 2,
+      "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, curr 189.82, ~-8.4%, Score 32.3), Cloud/AI-These intakt (Q3 Backlog stark) – weiter beobachten, Algo hält bei schwachem Markt",
+      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, curr 194.14, ~-6.4%, Score 40.3), Cloud/AI-These intakt (Q3 Backlog stark) – weiter beobachten, Algo hält",
       "added_at": "2026-10-23"
     },
     {
@@ -39,7 +31,7 @@
       "title": "Adidas",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, curr 170.45, Score 51.7) – Qualität/Consumer-Zyklus beobachten, These prüfen, Algo hält (P&L ~-2.3%)",
+      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, curr 173.75, Score 57.7) – Qualität/Consumer-Zyklus beobachten, These prüfen, Algo hält (P&L ~-0.5%)",
       "added_at": "2026-11-08"
     },
     {
@@ -47,7 +39,7 @@
       "title": "Microsoft",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, curr 446.08, Score 33.4) – AI/Cloud-Qualität, weiter beobachten (P&L ~-5.6%)",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, curr 449.18, Score 39.4) – AI/Cloud-Qualität, weiter beobachten (P&L ~-4.9%)",
       "added_at": "2026-11-08"
     },
     {
@@ -55,7 +47,7 @@
       "title": "Visa",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, curr 386.41, Score 50.0) – Payment-Qualität beobachten, Valuation/These prüfen (P&L ~+2.7%)",
+      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, curr 391.50, Score 51.0) – Payment-Qualität beobachten, Valuation/These prüfen (P&L ~+4.0%)",
       "added_at": "2026-11-08"
     },
     {
@@ -63,7 +55,7 @@
       "title": "Hannover Rück",
       "priority": 2,
       "status": "active",
-      "reason": "Vollverkauft im Hybrid, Guidance/Solvency stark, Qualität intakt (Score 24.6) – weiter beobachten für möglichen Wiedereinstieg",
+      "reason": "Vollverkauft im Hybrid, Guidance/Solvency stark, Qualität intakt (Score 22.6) – weiter beobachten für möglichen Wiedereinstieg",
       "added_at": "2026-11-03"
     },
     {
@@ -71,7 +63,7 @@
       "title": "Munich Re",
       "priority": 2,
       "status": "active",
-      "reason": "Vollverkauft im Hybrid, Dividendenqualität und Score solide (35.5) – weiter beobachten",
+      "reason": "Vollverkauft im Hybrid, Dividendenqualität und Score solide (34.5) – weiter beobachten",
       "added_at": "2026-11-06"
     },
     {
@@ -79,7 +71,7 @@
       "title": "Siemens",
       "priority": 2,
       "status": "active",
-      "reason": "Industrie/Digitalisierung, Score 27.1 solide – Qualität beobachten, möglicher Kandidat",
+      "reason": "Industrie/Digitalisierung, Score 38.1 solide – Qualität beobachten, möglicher Kandidat",
       "added_at": "2026-11-19"
     },
     {
