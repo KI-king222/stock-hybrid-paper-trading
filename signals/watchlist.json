@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:24:00",
+  "updated_at": "2026-11-30T23:32:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -31,7 +31,7 @@
       "title": "Adidas",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, curr 173.75, Score 57.7) – Qualität/Consumer-Zyklus beobachten, These prüfen, Algo hält (P&L ~-0.5%)",
+      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, curr 173.75, Score 57.7 hoch) – Qualität/Consumer-Zyklus beobachten, These prüfen, Algo hält (P&L ~-0.5%)",
       "added_at": "2026-11-08"
     },
     {
