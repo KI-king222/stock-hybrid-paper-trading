@@ -2197,6 +2197,69 @@
         "SIE.DE": 269.25,
         "MSFT": 431.7498
       }
+    },
+    {
+      "date": "2026-12-04T10:44:02",
+      "source": "Hybrid A: Algo + KI-Gate (Kurse EUR)",
+      "n_signals": 5,
+      "decisions": [
+        {
+          "ticker": "SAP.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 39.3
+        },
+        {
+          "ticker": "ENR.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 62.2
+        },
+        {
+          "ticker": "ADS.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 55.7
+        },
+        {
+          "ticker": "MSFT",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 25.7
+        },
+        {
+          "ticker": "V",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 48.0
+        }
+      ],
+      "cash": 475.19,
+      "equity": 9992.38,
+      "external_profit": 242.0,
+      "wealth": 10234.38,
+      "positions": [
+        "SAP.DE",
+        "ENR.DE",
+        "ADS.DE",
+        "MSFT",
+        "V"
+      ],
+      "prices_eur_sample": {
+        "SIE.DE": 266.2,
+        "ALV.DE": 468.9,
+        "MSFT": 432.6373,
+        "BMW.DE": 56.92,
+        "HNR1.DE": 290.4,
+        "AMZN": 239.682,
+        "MUV2.DE": 568.2,
+        "AAPL": 321.2525
+      }
     }
   ]
 }
