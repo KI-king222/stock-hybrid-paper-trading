@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-04T10:43:57",
+  "date": "2026-12-05T02:58:22",
   "signals": [
     {
       "ticker": "SAP.DE",
       "action": "halten",
       "shares": null,
-      "score": 39.3,
-      "reason": "Halten · P&L -6.9% · Score 39",
-      "source_date": "2026-12-04T10:32:08"
+      "score": 32.3,
+      "reason": "Halten · P&L -6.4% · Score 32",
+      "source_date": "2026-12-05T02:47:04"
     },
     {
       "ticker": "ENR.DE",
       "action": "halten",
       "shares": null,
-      "score": 62.2,
-      "reason": "Halten · P&L +0.3% · Score 62",
-      "source_date": "2026-12-04T10:32:08"
+      "score": 65.2,
+      "reason": "Halten · P&L -0.2% · Score 65",
+      "source_date": "2026-12-05T02:47:04"
     },
     {
       "ticker": "ADS.DE",
@@ -23,51 +23,51 @@
       "shares": null,
       "score": 55.7,
       "reason": "Halten · P&L -1.7% · Score 56",
-      "source_date": "2026-12-04T10:32:08"
+      "source_date": "2026-12-05T02:47:04"
     },
     {
       "ticker": "MSFT",
       "action": "halten",
       "shares": null,
       "score": 25.7,
-      "reason": "Halten · P&L -8.5% · Score 26",
-      "source_date": "2026-12-04T10:32:08"
+      "reason": "Halten · P&L -11.9% · Score 26",
+      "source_date": "2026-12-05T02:47:04"
     },
     {
       "ticker": "V",
       "action": "halten",
       "shares": null,
       "score": 48.0,
-      "reason": "Halten · P&L +5.8% · Score 48",
-      "source_date": "2026-12-04T10:32:08"
+      "reason": "Halten · P&L +5.9% · Score 48",
+      "source_date": "2026-12-05T02:47:04"
     }
   ],
   "scores": {
-    "ADS.DE": 55.7,
-    "IFX.DE": 52.7,
-    "AIR.DE": 5.5,
-    "BAS.DE": 21.9,
-    "RWE.DE": -9.7,
-    "GOOGL": 6.8,
-    "BMW.DE": -2.7,
-    "MC.PA": 30.8,
-    "AI.PA": 21.1,
-    "ENR.DE": 62.2,
-    "META": 28.2,
-    "NVDA": 32.3,
     "V": 48.0,
-    "SIE.DE": 55.8,
-    "AAPL": 8.0,
-    "DHL.DE": 19.6,
-    "AMZN": -1.1,
-    "OR.PA": 24.3,
-    "MUV2.DE": 27.5,
-    "JPM": 31.4,
-    "HNR1.DE": 20.6,
-    "SAP.DE": 39.3,
-    "ALV.DE": 23.3,
+    "JPM": 29.4,
     "MBG.DE": -2.6,
-    "ASML.AS": 33.8,
-    "MSFT": 25.7
+    "BAS.DE": 23.9,
+    "MUV2.DE": 32.5,
+    "RWE.DE": -8.7,
+    "ASML.AS": 49.8,
+    "IFX.DE": 62.7,
+    "ADS.DE": 55.7,
+    "ALV.DE": 23.3,
+    "HNR1.DE": 20.6,
+    "MC.PA": 28.8,
+    "SIE.DE": 57.8,
+    "BMW.DE": -6.7,
+    "AAPL": 12.0,
+    "GOOGL": -3.2,
+    "NVDA": 20.3,
+    "MSFT": 25.7,
+    "SAP.DE": 32.3,
+    "AI.PA": 21.1,
+    "AMZN": -1.1,
+    "DHL.DE": 21.6,
+    "OR.PA": 23.3,
+    "META": 27.2,
+    "AIR.DE": 5.5,
+    "ENR.DE": 65.2
   }
 }
