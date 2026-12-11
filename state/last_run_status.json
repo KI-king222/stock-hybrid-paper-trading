@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-10T22:21:17",
-  "headline": "Hybrid A 10.12.2026 22:21 | Vermögen 9,961 € | Cash 475 € | Pos 5 | Kurse EUR",
-  "wealth": 9961.5,
+  "last_run": "2026-12-11T10:59:56",
+  "headline": "Hybrid A 11.12.2026 10:59 | Vermögen 9,774 € | Cash 475 € | Pos 5 | Kurse EUR",
+  "wealth": 9774.27,
   "cash": 475.19,
   "n_positions": 5,
-  "n_decisions": 5,
+  "n_decisions": 4,
   "actions": []
 }
