@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:20:00",
+  "updated_at": "2026-12-14T23:19:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -15,7 +15,7 @@
       "title": "Siemens Energy",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, Score 50.2, P&L ~-5.6%) – Backlog/Guidance-These intakt, Algo hält (Markt schwach)",
+      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, aktuell 123.02, Score 50.2, P&L ~-4.2%) – Backlog/Guidance-These intakt, Algo hält (Markt schwach, kein Zukauf)",
       "added_at": "2026-10-23"
     },
     {
@@ -23,7 +23,7 @@
       "title": "SAP",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, Score 23.3, P&L ~-10.3%) – Cloud/AI-These intakt, Algo hält bei schwachem Momentum",
+      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, aktuell 183.12, Score 23.3, P&L ~-11.7%) – Cloud/AI-These intakt, Algo hält bei schwachem Momentum",
       "added_at": "2026-10-23"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Infineon",
       "priority": 1,
       "status": "active",
-      "reason": "Starker Score 51.7, Semiconductor/Auto/AI-Thema – höchster Score im Universe, Qualität beobachten für möglichen Einstieg",
+      "reason": "Starker Score 51.7 (höchster im Universe), Semiconductor/Auto/AI-Thema – Qualität beobachten für möglichen Einstieg",
       "added_at": "2026-12-11"
     },
     {
@@ -47,7 +47,7 @@
       "title": "Adidas",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, Score 37.7, P&L ~-5.6%) – Qualität/Consumer beobachten, Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, aktuell 164.85, Score 37.7, P&L ~-5.6%) – Qualität/Consumer beobachten, Algo hält",
       "added_at": "2026-11-08"
     },
     {
@@ -55,7 +55,7 @@
       "title": "Microsoft",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 25.7, P&L ~-13.5%) – AI/Cloud-Qualität, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, aktuell 408.76, Score 25.7, P&L ~-13.5%) – AI/Cloud-Qualität, weiter beobachten",
       "added_at": "2026-11-08"
     },
     {
@@ -63,7 +63,7 @@
       "title": "Visa",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot noch gehalten (4 Stk.), Algo-Score 45.4 stark – Payment-Qualität, weiter beobachten (Algo hat bereits vollverkauft)",
+      "reason": "Im Hybrid-Depot noch gehalten (4 Stk. @376.42, aktuell ~399, +~6%), Algo-Score 45.4 stark – Payment-Qualität, weiter beobachten (Algo hat bereits vollverkauft)",
       "added_at": "2026-11-08"
     },
     {
