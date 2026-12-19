@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-19T00:46:30",
-  "headline": "Hybrid A 19.12.2026 00:46 | Vermögen 9,996 € | Cash 79 € | Pos 6 | Kurse EUR",
-  "wealth": 9996.11,
+  "last_run": "2026-12-19T22:19:45",
+  "headline": "Hybrid A 19.12.2026 22:19 | Vermögen 10,114 € | Cash 79 € | Pos 6 | Kurse EUR",
+  "wealth": 10114.01,
   "cash": 79.37,
   "n_positions": 6,
   "n_decisions": 6,
   "actions": [
-    "kauf NVDA",
+    "kauf_fail NVDA",
     "kauf_fail IFX.DE"
   ]
 }
