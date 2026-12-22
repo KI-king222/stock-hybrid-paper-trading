@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:25:00",
+  "updated_at": "2026-12-22T23:21:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -7,7 +7,7 @@
       "title": "Siemens Energy",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, aktuell 131.04, Score 62.2, P&L ~+2.0%) \u2013 h\u00f6chster Score, Backlog/Guidance-These intakt, Algo h\u00e4lt",
+      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, aktuell 131.04, Score 59.2, P&L ~+2.0%) – höchster Score, Backlog/Guidance-These intakt, Algo hält",
       "added_at": "2026-10-23"
     },
     {
@@ -15,55 +15,55 @@
       "title": "Infineon",
       "priority": 1,
       "status": "active",
-      "reason": "Starker Score 52.1, Semiconductor/Auto/AI \u2013 Algo Neukauf-Vorschlag (Cash-Druck), Qualit\u00e4t beobachten / m\u00f6glicher Einstieg",
+      "reason": "Starker Score 54.1, Semiconductor/Auto/AI – Algo hält (nicht im Hybrid), Qualität beobachten / möglicher Einstieg bei Cash",
       "added_at": "2026-12-11"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "NVIDIA",
-      "priority": 1,
-      "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, aktuell 132.37, Score 51.8, P&L ~+0.6%) \u2013 AI-Demand stark, These intakt (KI Earnings-Beat), Algo Neukauf ausgef\u00fchrt",
-      "added_at": "2026-12-18"
     },
     {
       "ticker": "ASML.AS",
       "title": "ASML Holding",
       "priority": 1,
       "status": "active",
-      "reason": "Monopol Lithographie, AI-Chip-Demand, Score 51.8 \u2013 Premium-Bewertung, weiter beobachten f\u00fcr m\u00f6glichen Einstieg bei Dip",
+      "reason": "Monopol Lithographie, AI-Chip-Demand, Score 49.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
       "added_at": "2026-10-23"
+    },
+    {
+      "ticker": "V",
+      "title": "Visa",
+      "priority": 1,
+      "status": "active",
+      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, aktuell 404.66, +~7.5%, Score 49.0) – Payment-Qualität, Algo hält, weiter beobachten",
+      "added_at": "2026-11-08"
     },
     {
       "ticker": "SAP.DE",
       "title": "SAP",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, aktuell 187.2, Score 43.3, P&L ~-9.7%) \u2013 Cloud/AI-These intakt, Algo h\u00e4lt bei schwachem Momentum",
+      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, aktuell 187.2, Score 45.3, P&L ~-9.7%) – Cloud/AI-These intakt, Algo hält bei schwachem Momentum",
       "added_at": "2026-10-23"
     },
     {
-      "ticker": "MSFT",
-      "title": "Microsoft",
-      "priority": 2,
+      "ticker": "NVDA",
+      "title": "NVIDIA",
+      "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, aktuell 423.80, Score 50.7, P&L ~-10.3%) \u2013 AI/Cloud-Qualit\u00e4t, weiter beobachten",
-      "added_at": "2026-11-08"
-    },
-    {
-      "ticker": "V",
-      "title": "Visa",
-      "priority": 2,
-      "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, aktuell 401.36, +~6.6%, Score 47.0) \u2013 Payment-Qualit\u00e4t, weiter beobachten",
-      "added_at": "2026-11-08"
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, aktuell 132.27, Score 44.8, P&L ~+0.5%) – AI-Demand stark, These intakt (KI Earnings-Beat), Algo hält",
+      "added_at": "2026-12-18"
     },
     {
       "ticker": "ADS.DE",
       "title": "Adidas",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, aktuell 162.7, Score 38.7, P&L ~-6.8%) \u2013 Qualit\u00e4t/Consumer beobachten, Algo h\u00e4lt",
+      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, aktuell 162.7, Score 47.7, P&L ~-6.8%) – Qualität/Consumer beobachten, Algo hält",
+      "added_at": "2026-11-08"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft",
+      "priority": 2,
+      "status": "active",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, aktuell 429.03, Score 45.7, P&L ~-9.2%) – AI/Cloud-Qualität, weiter beobachten",
       "added_at": "2026-11-08"
     },
     {
@@ -71,7 +71,7 @@
       "title": "Siemens",
       "priority": 2,
       "status": "active",
-      "reason": "Industrie/Digitalisierung, Score 44.8 \u2013 Qualit\u00e4t beobachten, m\u00f6glicher Kandidat bei besserem Momentum",
+      "reason": "Industrie/Digitalisierung, Score 44.8 – Qualität beobachten, möglicher Kandidat bei besserem Momentum",
       "added_at": "2026-11-19"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Meta Platforms",
       "priority": 2,
       "status": "active",
-      "reason": "Score 36.2, AI/Advertising-Qualit\u00e4t \u2013 beobachten f\u00fcr m\u00f6glichen Einstieg",
+      "reason": "Score 36.2, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
       "added_at": "2026-12-12"
     },
     {
@@ -87,15 +87,15 @@
       "title": "Munich Re",
       "priority": 2,
       "status": "active",
-      "reason": "Vollverkauft im Hybrid, Dividendenqualit\u00e4t, Score 32.5 \u2013 weiter beobachten",
+      "reason": "Vollverkauft im Hybrid, Dividendenqualität, Score 34.5 – weiter beobachten",
       "added_at": "2026-11-06"
     },
     {
       "ticker": "HNR1.DE",
-      "title": "Hannover R\u00fcck",
+      "title": "Hannover Rück",
       "priority": 3,
       "status": "active",
-      "reason": "Vollverkauft im Hybrid, Guidance/Solvency, Score 12.6 \u2013 niedriger Priorit\u00e4t beobachten",
+      "reason": "Vollverkauft im Hybrid, Guidance/Solvency, Score 20.6 – niedriger Priorität beobachten",
       "added_at": "2026-11-03"
     },
     {
@@ -103,7 +103,7 @@
       "title": "Hewlett Packard Enterprise",
       "priority": 3,
       "status": "active",
-      "reason": "AI-Server/Backlog-Thema \u2013 noch nicht kaufreif, Valuation pr\u00fcfen",
+      "reason": "AI-Server/Backlog-Thema – noch nicht kaufreif, Valuation prüfen",
       "added_at": "2026-10-23"
     },
     {
@@ -111,7 +111,7 @@
       "title": "Bloom Energy",
       "priority": 3,
       "status": "active",
-      "reason": "AI-Power / Energie-Infrastruktur \u2013 hohe Volatilit\u00e4t, beobachten",
+      "reason": "AI-Power / Energie-Infrastruktur – hohe Volatilität, beobachten",
       "added_at": "2026-10-25"
     }
   ]
