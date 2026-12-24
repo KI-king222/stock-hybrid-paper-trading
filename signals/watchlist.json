@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:22:00",
+  "updated_at": "2026-12-24T23:22:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -7,7 +7,7 @@
       "title": "Siemens Energy",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, aktuell 133.96, Score 64.2, P&L ~+4.3%) – höchster Score, Backlog/Guidance-These intakt, Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, Score 64.2, P&L ~+5%) – höchster Score, Backlog/Guidance-These intakt, Algo hält",
       "added_at": "2026-10-23"
     },
     {
@@ -15,7 +15,7 @@
       "title": "Infineon",
       "priority": 1,
       "status": "active",
-      "reason": "Starker Score 57.1, Semiconductor/Auto/AI – Algo hält (nicht im Hybrid), Qualität beobachten / möglicher Einstieg bei Cash",
+      "reason": "Starker Score 56.1, Semiconductor/Auto/AI – Algo hält (nicht im Hybrid), Qualität beobachten / möglicher Einstieg bei Cash",
       "added_at": "2026-12-11"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Visa",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, aktuell 404.40, +~7.4%, Score 49.0) – Payment-Qualität, Algo hält, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, Score 49.0) – Payment-Qualität, Algo hält, weiter beobachten",
       "added_at": "2026-11-08"
     },
     {
@@ -39,7 +39,7 @@
       "title": "SAP",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, aktuell 190.16, Score 47.3, P&L ~-8.3%) – Cloud/AI-These intakt, Algo hält bei schwachem Momentum",
+      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, Score 45.3, P&L ~-7%) – Cloud/AI-These intakt, Algo hält bei schwachem Momentum",
       "added_at": "2026-10-23"
     },
     {
@@ -47,7 +47,7 @@
       "title": "NVIDIA",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, aktuell 132.19, Score 44.8, P&L ~+0.4%) – AI-Demand stark, These intakt (KI Earnings-Beat), Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, Score 41.8, P&L ~+0.2%) – AI-Demand stark, These intakt (KI Earnings-Beat), Algo hält",
       "added_at": "2026-12-18"
     },
     {
@@ -55,7 +55,7 @@
       "title": "Adidas",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, aktuell 161.15, Score 47.7, P&L ~-7.7%) – Qualität/Consumer beobachten, Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, Score 50.7, P&L ~-6.8%) – Qualität/Consumer beobachten, Algo hält",
       "added_at": "2026-11-08"
     },
     {
@@ -63,7 +63,7 @@
       "title": "Microsoft",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, aktuell 428.76, Score 45.7, P&L ~-9.3%) – AI/Cloud-Qualität, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 50.7, P&L ~-8.8%) – AI/Cloud-Qualität, weiter beobachten",
       "added_at": "2026-11-08"
     },
     {
@@ -71,7 +71,7 @@
       "title": "Siemens",
       "priority": 2,
       "status": "active",
-      "reason": "Industrie/Digitalisierung, Score 51.8 – Qualität beobachten, möglicher Kandidat bei besserem Momentum",
+      "reason": "Industrie/Digitalisierung, Score 54.8 – Qualität beobachten, möglicher Kandidat bei besserem Momentum",
       "added_at": "2026-11-19"
     },
     {
@@ -87,7 +87,7 @@
       "title": "Munich Re",
       "priority": 2,
       "status": "active",
-      "reason": "Vollverkauft im Hybrid, Dividendenqualität, Score 34.5 – weiter beobachten",
+      "reason": "Vollverkauft im Hybrid, Dividendenqualität, Score 36.5 – weiter beobachten",
       "added_at": "2026-11-06"
     },
     {
@@ -95,7 +95,7 @@
       "title": "Hannover Rück",
       "priority": 3,
       "status": "active",
-      "reason": "Vollverkauft im Hybrid, Guidance/Solvency, Score 20.6 – niedriger Priorität beobachten",
+      "reason": "Vollverkauft im Hybrid, Guidance/Solvency, Score 24.6 – niedriger Priorität beobachten",
       "added_at": "2026-11-03"
     },
     {
