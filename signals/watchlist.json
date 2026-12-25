@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:22:00",
+  "updated_at": "2026-12-25T23:22:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -7,7 +7,7 @@
       "title": "Siemens Energy",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, Score 64.2, P&L ~+5%) – höchster Score, Backlog/Guidance-These intakt, Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, Score 63.2, P&L ~+5%) – höchster Score, Backlog/Guidance-These intakt, Algo hält",
       "added_at": "2026-10-23"
     },
     {
@@ -15,31 +15,39 @@
       "title": "Infineon",
       "priority": 1,
       "status": "active",
-      "reason": "Starker Score 56.1, Semiconductor/Auto/AI – Algo hält (nicht im Hybrid), Qualität beobachten / möglicher Einstieg bei Cash",
+      "reason": "Starker Score 54.1, Semiconductor/Auto/AI – Algo hält (nicht im Hybrid), Qualität beobachten / möglicher Einstieg bei Cash",
       "added_at": "2026-12-11"
     },
     {
-      "ticker": "ASML.AS",
-      "title": "ASML Holding",
+      "ticker": "SIE.DE",
+      "title": "Siemens",
       "priority": 1,
       "status": "active",
-      "reason": "Monopol Lithographie, AI-Chip-Demand, Score 49.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
-      "added_at": "2026-10-23"
+      "reason": "Industrie/Digitalisierung, Score 54.8 – Qualität, möglicher Kandidat bei besserem Momentum / Cash",
+      "added_at": "2026-11-19"
     },
     {
       "ticker": "V",
       "title": "Visa",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, Score 49.0) – Payment-Qualität, Algo hält, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, Score 48.0) – Payment-Qualität, Algo hält, weiter beobachten",
       "added_at": "2026-11-08"
+    },
+    {
+      "ticker": "ASML.AS",
+      "title": "ASML Holding",
+      "priority": 2,
+      "status": "active",
+      "reason": "Monopol Lithographie, AI-Chip-Demand, Score 43.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
+      "added_at": "2026-10-23"
     },
     {
       "ticker": "SAP.DE",
       "title": "SAP",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, Score 45.3, P&L ~-7%) – Cloud/AI-These intakt, Algo hält bei schwachem Momentum",
+      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, Score 47.3, P&L ~-7%) – Cloud/AI-These intakt, Algo hält bei schwachem Momentum",
       "added_at": "2026-10-23"
     },
     {
@@ -47,7 +55,7 @@
       "title": "NVIDIA",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, Score 41.8, P&L ~+0.2%) – AI-Demand stark, These intakt (KI Earnings-Beat), Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, Score 47.8, P&L ~+0.7%) – AI-Demand stark, These intakt (KI Earnings-Beat), Algo hält",
       "added_at": "2026-12-18"
     },
     {
@@ -55,7 +63,7 @@
       "title": "Adidas",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, Score 50.7, P&L ~-6.8%) – Qualität/Consumer beobachten, Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, Score 53.7, P&L ~-6.8%) – Qualität/Consumer beobachten, Algo hält",
       "added_at": "2026-11-08"
     },
     {
@@ -63,23 +71,15 @@
       "title": "Microsoft",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 50.7, P&L ~-8.8%) – AI/Cloud-Qualität, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 50.7, P&L ~-7.7%) – AI/Cloud-Qualität, weiter beobachten",
       "added_at": "2026-11-08"
-    },
-    {
-      "ticker": "SIE.DE",
-      "title": "Siemens",
-      "priority": 2,
-      "status": "active",
-      "reason": "Industrie/Digitalisierung, Score 54.8 – Qualität beobachten, möglicher Kandidat bei besserem Momentum",
-      "added_at": "2026-11-19"
     },
     {
       "ticker": "META",
       "title": "Meta Platforms",
       "priority": 2,
       "status": "active",
-      "reason": "Score 36.2, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
+      "reason": "Score 30.9, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
       "added_at": "2026-12-12"
     },
     {
