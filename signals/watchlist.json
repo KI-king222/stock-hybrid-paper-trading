@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:22:00",
+  "updated_at": "2026-12-26T23:20:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -7,7 +7,7 @@
       "title": "Siemens Energy",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, Score 63.2, P&L ~+5%) – höchster Score, Backlog/Guidance-These intakt, Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, Score 63.2 höchster, P&L ~+5%) – Backlog/Guidance-These intakt, Algo hält",
       "added_at": "2026-10-23"
     },
     {
@@ -27,20 +27,20 @@
       "added_at": "2026-11-19"
     },
     {
+      "ticker": "MSFT",
+      "title": "Microsoft",
+      "priority": 1,
+      "status": "active",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 54.7, P&L ~-7.5%) – AI/Cloud-Qualität, Algo hält, weiter beobachten",
+      "added_at": "2026-11-08"
+    },
+    {
       "ticker": "V",
       "title": "Visa",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, Score 48.0) – Payment-Qualität, Algo hält, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, Score 51.0) – Payment-Qualität, Algo hält, weiter beobachten",
       "added_at": "2026-11-08"
-    },
-    {
-      "ticker": "ASML.AS",
-      "title": "ASML Holding",
-      "priority": 2,
-      "status": "active",
-      "reason": "Monopol Lithographie, AI-Chip-Demand, Score 43.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
-      "added_at": "2026-10-23"
     },
     {
       "ticker": "SAP.DE",
@@ -55,7 +55,7 @@
       "title": "NVIDIA",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, Score 47.8, P&L ~+0.7%) – AI-Demand stark, These intakt (KI Earnings-Beat), Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, Score 45.8, P&L ~+1%) – AI-Demand stark, These intakt (KI Earnings-Beat), Algo hält",
       "added_at": "2026-12-18"
     },
     {
@@ -67,19 +67,19 @@
       "added_at": "2026-11-08"
     },
     {
-      "ticker": "MSFT",
-      "title": "Microsoft",
+      "ticker": "ASML.AS",
+      "title": "ASML Holding",
       "priority": 2,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 50.7, P&L ~-7.7%) – AI/Cloud-Qualität, weiter beobachten",
-      "added_at": "2026-11-08"
+      "reason": "Monopol Lithographie, AI-Chip-Demand, Score 39.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
+      "added_at": "2026-10-23"
     },
     {
       "ticker": "META",
       "title": "Meta Platforms",
       "priority": 2,
       "status": "active",
-      "reason": "Score 30.9, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
+      "reason": "Score 29.9, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
       "added_at": "2026-12-12"
     },
     {
