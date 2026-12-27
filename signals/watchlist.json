@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:20:00",
+  "updated_at": "2026-12-27T23:25:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -9,14 +9,6 @@
       "status": "active",
       "reason": "Im Hybrid-Depot gehalten (20 Stk. @128.46, Score 63.2 höchster, P&L ~+5%) – Backlog/Guidance-These intakt, Algo hält",
       "added_at": "2026-10-23"
-    },
-    {
-      "ticker": "IFX.DE",
-      "title": "Infineon",
-      "priority": 1,
-      "status": "active",
-      "reason": "Starker Score 54.1, Semiconductor/Auto/AI – Algo hält (nicht im Hybrid), Qualität beobachten / möglicher Einstieg bei Cash",
-      "added_at": "2026-12-11"
     },
     {
       "ticker": "SIE.DE",
@@ -32,6 +24,22 @@
       "priority": 1,
       "status": "active",
       "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 54.7, P&L ~-7.5%) – AI/Cloud-Qualität, Algo hält, weiter beobachten",
+      "added_at": "2026-11-08"
+    },
+    {
+      "ticker": "IFX.DE",
+      "title": "Infineon",
+      "priority": 1,
+      "status": "active",
+      "reason": "Starker Score 54.1, Semiconductor/Auto/AI – Algo hält (nicht im Hybrid), Qualität beobachten / möglicher Einstieg bei Cash",
+      "added_at": "2026-12-11"
+    },
+    {
+      "ticker": "ADS.DE",
+      "title": "Adidas",
+      "priority": 1,
+      "status": "active",
+      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, Score 53.7, P&L ~-6.8%) – Qualität/Consumer beobachten, Algo hält",
       "added_at": "2026-11-08"
     },
     {
@@ -59,14 +67,6 @@
       "added_at": "2026-12-18"
     },
     {
-      "ticker": "ADS.DE",
-      "title": "Adidas",
-      "priority": 2,
-      "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, Score 53.7, P&L ~-6.8%) – Qualität/Consumer beobachten, Algo hält",
-      "added_at": "2026-11-08"
-    },
-    {
       "ticker": "ASML.AS",
       "title": "ASML Holding",
       "priority": 2,
@@ -75,20 +75,20 @@
       "added_at": "2026-10-23"
     },
     {
-      "ticker": "META",
-      "title": "Meta Platforms",
-      "priority": 2,
-      "status": "active",
-      "reason": "Score 29.9, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
-      "added_at": "2026-12-12"
-    },
-    {
       "ticker": "MUV2.DE",
       "title": "Munich Re",
       "priority": 2,
       "status": "active",
       "reason": "Vollverkauft im Hybrid, Dividendenqualität, Score 36.5 – weiter beobachten",
       "added_at": "2026-11-06"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Platforms",
+      "priority": 2,
+      "status": "active",
+      "reason": "Score 29.9, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
+      "added_at": "2026-12-12"
     },
     {
       "ticker": "HNR1.DE",
