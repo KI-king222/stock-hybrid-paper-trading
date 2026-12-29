@@ -3468,6 +3468,77 @@
         "SIE.DE": 263.55,
         "ALV.DE": 482.6
       }
+    },
+    {
+      "date": "2026-12-29T03:50:33",
+      "source": "Hybrid A: Algo + KI-Gate (Kurse EUR)",
+      "n_signals": 6,
+      "decisions": [
+        {
+          "ticker": "SAP.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 49.3
+        },
+        {
+          "ticker": "ENR.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 65.2
+        },
+        {
+          "ticker": "ADS.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 55.7
+        },
+        {
+          "ticker": "MSFT",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 53.7
+        },
+        {
+          "ticker": "NVDA",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 41.8
+        },
+        {
+          "ticker": "IFX.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 51.1
+        }
+      ],
+      "cash": 79.37,
+      "equity": 10190.71,
+      "external_profit": 242.0,
+      "wealth": 10432.71,
+      "positions": [
+        "SAP.DE",
+        "ENR.DE",
+        "ADS.DE",
+        "MSFT",
+        "V",
+        "NVDA"
+      ],
+      "prices_eur_sample": {
+        "SIE.DE": 264.9,
+        "GOOGL": 271.967,
+        "MUV2.DE": 599.8,
+        "BMW.DE": 61.94,
+        "AI.PA": 186.0,
+        "ADS.DE": 165.0,
+        "META": 683.3948,
+        "NVDA": 132.956
+      }
     }
   ]
 }
