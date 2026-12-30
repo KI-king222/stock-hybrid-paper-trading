@@ -3539,6 +3539,85 @@
         "META": 683.3948,
         "NVDA": 132.956
       }
+    },
+    {
+      "date": "2026-12-30T02:00:50",
+      "source": "Hybrid A: Algo + KI-Gate (Kurse EUR)",
+      "n_signals": 7,
+      "decisions": [
+        {
+          "ticker": "ENR.DE",
+          "algo_action": "verkauf",
+          "final": "halten",
+          "gate": "kein KI-Veto",
+          "score": 65.2
+        },
+        {
+          "ticker": "SAP.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 49.3
+        },
+        {
+          "ticker": "ADS.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 55.7
+        },
+        {
+          "ticker": "MSFT",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 53.7
+        },
+        {
+          "ticker": "NVDA",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 41.8
+        },
+        {
+          "ticker": "IFX.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 51.1
+        },
+        {
+          "ticker": "IFX.DE",
+          "algo_action": "reinvestition",
+          "final": "kauf_fail",
+          "shares": 2.0,
+          "gate": "kein KI-Veto",
+          "score": 51.1
+        }
+      ],
+      "cash": 79.37,
+      "equity": 10203.69,
+      "external_profit": 242.0,
+      "wealth": 10445.69,
+      "positions": [
+        "SAP.DE",
+        "ENR.DE",
+        "ADS.DE",
+        "MSFT",
+        "V",
+        "NVDA"
+      ],
+      "prices_eur_sample": {
+        "AAPL": 323.4438,
+        "MC.PA": 375.5,
+        "META": 686.0196,
+        "OR.PA": 456.4,
+        "ASML.AS": 1298.0,
+        "HNR1.DE": 301.6,
+        "V": 420.6576,
+        "IFX.DE": 49.1
+      }
     }
   ]
 }
