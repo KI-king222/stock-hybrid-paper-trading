@@ -3618,6 +3618,94 @@
         "V": 420.6576,
         "IFX.DE": 49.1
       }
+    },
+    {
+      "date": "2026-12-31T01:48:50",
+      "source": "Hybrid A: Algo + KI-Gate (Kurse EUR)",
+      "n_signals": 8,
+      "decisions": [
+        {
+          "ticker": "SAP.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 47.3
+        },
+        {
+          "ticker": "ADS.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 55.7
+        },
+        {
+          "ticker": "MSFT",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 53.7
+        },
+        {
+          "ticker": "NVDA",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 46.8
+        },
+        {
+          "ticker": "IFX.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 51.1
+        },
+        {
+          "ticker": "IFX.DE",
+          "algo_action": "reinvestition",
+          "final": "kauf_fail",
+          "shares": 21.0,
+          "gate": "kein KI-Veto",
+          "score": 51.1
+        },
+        {
+          "ticker": "SIE.DE",
+          "algo_action": "neukauf",
+          "final": "kauf_fail",
+          "shares": 4.0,
+          "gate": "kein KI-Veto",
+          "score": 54.8
+        },
+        {
+          "ticker": "V",
+          "algo_action": "neukauf",
+          "final": "kauf_fail",
+          "shares": 2.0,
+          "gate": "kein KI-Veto",
+          "score": 49.0
+        }
+      ],
+      "cash": 79.37,
+      "equity": 10264.98,
+      "external_profit": 242.0,
+      "wealth": 10506.98,
+      "positions": [
+        "SAP.DE",
+        "ENR.DE",
+        "ADS.DE",
+        "MSFT",
+        "V",
+        "NVDA"
+      ],
+      "prices_eur_sample": {
+        "AI.PA": 186.0,
+        "HNR1.DE": 300.8,
+        "SIE.DE": 264.55,
+        "IFX.DE": 49.17,
+        "GOOGL": 269.4164,
+        "AMZN": 258.5095,
+        "NVDA": 132.1938,
+        "BAS.DE": 50.64
+      }
     }
   ]
 }

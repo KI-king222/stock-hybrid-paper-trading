@@ -1,11 +1,13 @@
 {
-  "last_run": "2026-12-30T02:00:50",
-  "headline": "Hybrid A 30.12.2026 02:00 | Vermögen 10,446 € | Cash 79 € | Pos 6 | Kurse EUR",
-  "wealth": 10445.69,
+  "last_run": "2026-12-31T01:48:50",
+  "headline": "Hybrid A 31.12.2026 01:48 | Vermögen 10,507 € | Cash 79 € | Pos 6 | Kurse EUR",
+  "wealth": 10506.98,
   "cash": 79.37,
   "n_positions": 6,
-  "n_decisions": 7,
+  "n_decisions": 8,
   "actions": [
-    "kauf_fail IFX.DE"
+    "kauf_fail IFX.DE",
+    "kauf_fail SIE.DE",
+    "kauf_fail V"
   ]
 }
