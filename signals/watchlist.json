@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:21:00",
+  "updated_at": "2026-12-31T23:21:00",
   "scale": "1 = hoch (nahe Interesse), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -7,7 +7,7 @@
       "title": "Siemens Energy",
       "priority": 1,
       "status": "active",
-      "reason": "Algo Vollverkauf-Trigger (+7.7%, Score 65.2 höchster); Hybrid hält 20 Stk. @128.46 (aktuell ~137.8). These intakt (Rekord-Backlog, Guidance) – weiter beobachten nach möglichem Verkauf / Re-Entry",
+      "reason": "Score 63.2 höchster, starkes Wachstum (Umsatz +32.6%, Gewinn +85.7%), Hybrid hält 20 Stk. @128.46 (aktuell ~140). These intakt – weiter beobachten (kein Verkauf heute)",
       "added_at": "2026-10-23"
     },
     {
@@ -15,7 +15,7 @@
       "title": "Siemens",
       "priority": 1,
       "status": "active",
-      "reason": "Industrie/Digitalisierung, Score 54.8 – Qualität, möglicher Kandidat bei besserem Momentum / freiem Cash",
+      "reason": "Score 54.8, Algo neukauf 4 Stk. vorgeschlagen; Industrie/Digitalisierung Qualität, Umsatz +23.7% – beobachten (nicht im Hybrid, Cash-Druck)",
       "added_at": "2026-11-19"
     },
     {
@@ -23,7 +23,7 @@
       "title": "Microsoft",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 53.7, P&L ~-8.0%) – AI/Cloud-Qualität, Algo hält, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @472.57, Score 53.7, P&L ~-7.7%) – AI/Cloud-Qualität, Algo hält, weiter beobachten",
       "added_at": "2026-11-08"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Infineon",
       "priority": 1,
       "status": "active",
-      "reason": "Score 51.1, Algo reinvestition 2 Stk. vorgeschlagen; Semiconductor/Auto/AI-Qualität – beobachten (nicht im Hybrid, Cash-Druck)",
+      "reason": "Score 51.1, Algo reinvestition 21 Stk. vorgeschlagen; Semiconductor/Auto/AI-Qualität, Umsatz +28.5% – beobachten (nicht im Hybrid, Cash-Druck)",
       "added_at": "2026-12-11"
     },
     {
@@ -39,7 +39,7 @@
       "title": "Adidas",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, Score 55.7, P&L ~-5.5%) – Qualität/Consumer, Algo hält, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (9 Stk. @174.55, Score 55.7, P&L ~-5.2%) – Qualität/Consumer, Algo hält, weiter beobachten",
       "added_at": "2026-11-08"
     },
     {
@@ -47,7 +47,7 @@
       "title": "Visa",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, Score 51.0) – Payment-Qualität, Algo hält, weiter beobachten",
+      "reason": "Im Hybrid-Depot gehalten (4 Stk. @376.42, Score 49.0); Algo neukauf 2 Stk. vorgeschlagen – Payment-Qualität, weiter beobachten",
       "added_at": "2026-11-08"
     },
     {
@@ -55,7 +55,7 @@
       "title": "SAP",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, Score 49.3, P&L ~-7.6%) – Cloud/AI-These intakt (Backlog), Algo hält bei schwachem Momentum",
+      "reason": "Im Hybrid-Depot gehalten (13 Stk. @207.33, Score 47.3, P&L ~-4.2%) – Cloud/AI-These intakt (Backlog), Algo hält bei schwachem Momentum",
       "added_at": "2026-10-23"
     },
     {
@@ -63,7 +63,7 @@
       "title": "NVIDIA",
       "priority": 1,
       "status": "active",
-      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, Score 41.8, P&L ~+1.4%) – AI-Demand stark, These intakt, Algo hält",
+      "reason": "Im Hybrid-Depot gehalten (3 Stk. @131.60, Score 46.8, P&L ~-2.0%) – AI-Demand stark, These intakt, Algo hält",
       "added_at": "2026-12-18"
     },
     {
@@ -71,7 +71,7 @@
       "title": "ASML Holding",
       "priority": 2,
       "status": "active",
-      "reason": "Monopol Lithographie, AI-Chip-Demand, Score 45.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
+      "reason": "Monopol Lithographie, AI-Chip-Demand, Score 48.8 – Premium-Bewertung, weiter beobachten für möglichen Einstieg bei Dip",
       "added_at": "2026-10-23"
     },
     {
@@ -87,7 +87,7 @@
       "title": "Meta Platforms",
       "priority": 2,
       "status": "active",
-      "reason": "Score 32.2, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
+      "reason": "Score 30.2, AI/Advertising-Qualität – beobachten für möglichen Einstieg",
       "added_at": "2026-12-12"
     },
     {
@@ -95,7 +95,7 @@
       "title": "Hannover Rück",
       "priority": 3,
       "status": "active",
-      "reason": "Vollverkauft im Hybrid, Guidance/Solvency, Score 24.6 – niedriger Priorität beobachten",
+      "reason": "Vollverkauft im Hybrid, Guidance/Solvency, Score 26.6 – niedriger Priorität beobachten",
       "added_at": "2026-11-03"
     },
     {
