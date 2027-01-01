@@ -3706,6 +3706,84 @@
         "NVDA": 132.1938,
         "BAS.DE": 50.64
       }
+    },
+    {
+      "date": "2027-01-01T01:58:41",
+      "source": "Hybrid A: Algo + KI-Gate (Kurse EUR)",
+      "n_signals": 7,
+      "decisions": [
+        {
+          "ticker": "SAP.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 49.3
+        },
+        {
+          "ticker": "ADS.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 59.7
+        },
+        {
+          "ticker": "MSFT",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 53.7
+        },
+        {
+          "ticker": "NVDA",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 36.8
+        },
+        {
+          "ticker": "IFX.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 51.1
+        },
+        {
+          "ticker": "SIE.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 55.8
+        },
+        {
+          "ticker": "V",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 48.0
+        }
+      ],
+      "cash": 79.37,
+      "equity": 10277.42,
+      "external_profit": 242.0,
+      "wealth": 10519.42,
+      "positions": [
+        "SAP.DE",
+        "ENR.DE",
+        "ADS.DE",
+        "MSFT",
+        "V",
+        "NVDA"
+      ],
+      "prices_eur_sample": {
+        "AI.PA": 186.44,
+        "IFX.DE": 49.435,
+        "SAP.DE": 195.5,
+        "MSFT": 436.1267,
+        "SIE.DE": 266.65,
+        "ASML.AS": 1294.6,
+        "NVDA": 128.9686,
+        "DHL.DE": 59.36
+      }
     }
   ]
 }

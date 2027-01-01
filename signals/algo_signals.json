@@ -1,97 +1,89 @@
 {
-  "date": "2026-12-31T01:48:44",
+  "date": "2027-01-01T01:58:32",
   "signals": [
     {
       "ticker": "SAP.DE",
       "action": "halten",
       "shares": null,
-      "score": 47.3,
-      "reason": "Halten · P&L -4.2% · Score 47",
-      "source_date": "2026-12-31T01:30:57"
+      "score": 49.3,
+      "reason": "Halten · P&L -4.2% · Score 49",
+      "source_date": "2027-01-01T01:48:39"
     },
     {
       "ticker": "ADS.DE",
       "action": "halten",
       "shares": null,
-      "score": 55.7,
-      "reason": "Halten · P&L -5.2% · Score 56",
-      "source_date": "2026-12-31T01:30:57"
+      "score": 59.7,
+      "reason": "Halten · P&L -5.2% · Score 60",
+      "source_date": "2027-01-01T01:48:39"
     },
     {
       "ticker": "MSFT",
       "action": "halten",
       "shares": null,
       "score": 53.7,
-      "reason": "Halten · P&L -7.7% · Score 54",
-      "source_date": "2026-12-31T01:30:57"
+      "reason": "Halten · P&L -8.7% · Score 54",
+      "source_date": "2027-01-01T01:48:39"
     },
     {
       "ticker": "NVDA",
       "action": "halten",
       "shares": null,
-      "score": 46.8,
-      "reason": "Halten · P&L -2.0% · Score 47",
-      "source_date": "2026-12-31T01:30:57"
+      "score": 36.8,
+      "reason": "Halten · P&L -3.3% · Score 37",
+      "source_date": "2027-01-01T01:48:39"
     },
     {
       "ticker": "IFX.DE",
       "action": "halten",
       "shares": null,
       "score": 51.1,
-      "reason": "Halten · P&L -0.8% · Score 51",
-      "source_date": "2026-12-31T01:30:57"
-    },
-    {
-      "ticker": "IFX.DE",
-      "action": "reinvestition",
-      "shares": 21.0,
-      "score": 51.1,
-      "reason": "Reinvestition in IFX.DE (~40% Cash, Score 51)",
-      "source_date": "2026-12-31T01:30:57"
+      "reason": "Halten · P&L -0.3% · Score 51",
+      "source_date": "2027-01-01T01:48:39"
     },
     {
       "ticker": "SIE.DE",
-      "action": "neukauf",
-      "shares": 4.0,
-      "score": 54.8,
-      "reason": "Neukauf SIE.DE (Score 55, ~40% Cash) · Cash-Druck",
-      "source_date": "2026-12-31T01:30:57"
+      "action": "halten",
+      "shares": null,
+      "score": 55.8,
+      "reason": "Halten · P&L +0.0% · Score 56",
+      "source_date": "2027-01-01T01:48:39"
     },
     {
       "ticker": "V",
-      "action": "neukauf",
-      "shares": 2.0,
-      "score": 49.0,
-      "reason": "Neukauf V (Score 49, ~40% Cash) · Cash-Druck",
-      "source_date": "2026-12-31T01:30:57"
+      "action": "halten",
+      "shares": null,
+      "score": 48.0,
+      "reason": "Halten · P&L -2.0% · Score 48",
+      "source_date": "2027-01-01T01:48:39"
     }
   ],
   "scores": {
-    "RWE.DE": -11.4,
-    "HNR1.DE": 26.6,
-    "MSFT": 53.7,
-    "IFX.DE": 51.1,
-    "ENR.DE": 63.2,
-    "MC.PA": 22.8,
-    "SAP.DE": 47.3,
-    "ASML.AS": 48.8,
+    "RWE.DE": -14.4,
+    "MUV2.DE": 36.5,
     "AIR.DE": 4.5,
-    "AMZN": 2.9,
-    "V": 49.0,
-    "DHL.DE": 21.6,
-    "ADS.DE": 55.7,
-    "MUV2.DE": 38.5,
-    "GOOGL": 1.8,
-    "BMW.DE": 5.3,
-    "OR.PA": 17.3,
-    "AI.PA": 19.1,
-    "JPM": 33.4,
-    "ALV.DE": 28.3,
-    "NVDA": 46.8,
+    "ALV.DE": 29.3,
+    "MC.PA": 24.8,
+    "ASML.AS": 47.8,
+    "SAP.DE": 49.3,
     "MBG.DE": 14.4,
-    "SIE.DE": 54.8,
-    "META": 30.2,
+    "MSFT": 53.7,
+    "AMZN": 1.9,
+    "META": 23.2,
+    "ENR.DE": 65.2,
+    "OR.PA": 19.3,
+    "V": 48.0,
+    "GOOGL": -2.2,
+    "SIE.DE": 55.8,
     "BAS.DE": 21.9,
-    "AAPL": 16.0
+    "JPM": 33.4,
+    "AAPL": 16.0,
+    "AI.PA": 19.1,
+    "IFX.DE": 51.1,
+    "BMW.DE": 5.3,
+    "DHL.DE": 21.6,
+    "HNR1.DE": 24.6,
+    "ADS.DE": 59.7,
+    "NVDA": 36.8
   }
 }
