@@ -3784,6 +3784,84 @@
         "NVDA": 128.9686,
         "DHL.DE": 59.36
       }
+    },
+    {
+      "date": "2027-01-02T02:06:31",
+      "source": "Hybrid A: Algo + KI-Gate (Kurse EUR)",
+      "n_signals": 7,
+      "decisions": [
+        {
+          "ticker": "SAP.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 49.3
+        },
+        {
+          "ticker": "ADS.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 59.7
+        },
+        {
+          "ticker": "MSFT",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 50.7
+        },
+        {
+          "ticker": "NVDA",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 24.8
+        },
+        {
+          "ticker": "IFX.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 51.1
+        },
+        {
+          "ticker": "SIE.DE",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 55.8
+        },
+        {
+          "ticker": "V",
+          "algo_action": "halten",
+          "final": "halten",
+          "gate": "halten – Gate nicht anwendbar",
+          "score": 44.0
+        }
+      ],
+      "cash": 79.37,
+      "equity": 10225.03,
+      "external_profit": 242.0,
+      "wealth": 10467.03,
+      "positions": [
+        "SAP.DE",
+        "ENR.DE",
+        "ADS.DE",
+        "MSFT",
+        "V",
+        "NVDA"
+      ],
+      "prices_eur_sample": {
+        "V": 409.7706,
+        "GOOGL": 265.4016,
+        "NVDA": 127.2512,
+        "JPM": 288.0869,
+        "MC.PA": 367.45,
+        "BMW.DE": 62.74,
+        "ASML.AS": 1290.2,
+        "AMZN": 254.8044
+      }
     }
   ]
 }
